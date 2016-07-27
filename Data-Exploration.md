@@ -4,6 +4,7 @@ This problem would be considered **binary classification** because the goal is t
 - Classification takes discrete class labels as inputs and evaluates a decision boundary. The evaluation is based on accuracy.
 
 # Exploring the Data
+The student data is divided between features and our target (passed)
 
 ## We can make a number of observations simply off the dataset including graduation rate:
 
