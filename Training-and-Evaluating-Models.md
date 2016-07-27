@@ -4,14 +4,20 @@ Now we begin to select models to evaluate our data. I have chosen three classifi
 
 
 ## *Model A: Support Vector Machines*
-Support vector machines is a supervised learning technique that is often used for classification. Support vectors are often used to calculate an optimal hyperplane by classifying training data into categorical functions. The algorithm then learns to assign new examples to a corresponding category of relating features. 
+Support vector machines](http://scikit-learn.org/stable/modules/svm.html "Support Vector Machines") are a supervised learning technique that is often used for classiciation. Support vectors are often used to calculate an optimal hyperplane by classifying training data into categorical functions. The algorithm then learns to assign new examples to a corresponding category of relating features. 
 
 The **strengths** of using SVMs are:
 - Highly effective with large datasets
-- Application versatility and ability to apply custom Kernel functions or the Kernel trick for domain knowledge
+- Memory efficient
+- Theoretical guarentees of performance
+- Not affected by local minima
+- Does not suffer from the *curse of dimensionality*
+- Application versatality and ability to apply custom Kernel functions or the *Kernel trick* for domain knowledge
 
 The **weaknesses** to using SVMs are: 
+- Performs best when the number of samples is greater tan the number of features 
 - Requires a developed kernel function
+- Does not provide probability estimates directly
 
 
 #### Tabular results for SVM:
@@ -25,17 +31,17 @@ The **weaknesses** to using SVMs are:
 
 
 ## *Model B: Nearest Neighbor*
-The nearest neighbor algorithm offers a simple learning method for classification data using instance-based learning. (Though it also can be used for unsupervised learning). 
+The [nearest neighbor](http://scikit-learn.org/stable/modules/neighbors.html "Nearest Neighbors") algorithm offers a simple learning method for classification data using instance based learning. (Though it also can be used for unsupervised learning). 
 
 The **strengths** of using the nearest neighbor algorithm are:
 - The simplicity of the model can be quick due to local approximation
 - The cost of the learning process is minimal
-- Accuracy increases and weights can be used to 'smooth' 
+- Accuracy increases and weights can be used to 'smooth' classifier
 
 The **weakness** of using k-nearest neighbor are:
 - Expense: The algorithm can be expensive when implementing on large datasets
 - Results can be subject to bias and underfitting
-- The curse of dimensionality is highly exhibited in the model
+- The curse of dimensionality is highly exibited in the model
 
 
 #### Tabular results for nearest neighbor classifier:
@@ -48,7 +54,7 @@ The **weakness** of using k-nearest neighbor are:
 | **MEAN**          |       *0.0011*          |    *0.0047*            |   *0.8379*       |    *0.7323*     |
 
 ### *Model C: Decision Tree*
-A decision tree model offers an intuitive model to split the model 
+A [decision tree](http://scikit-learn.org/stable/modules/tree.html "Decision Trees") model offers an intuitive method to split the data.
 
 The **benefits** of using a decision tree are: 
 - Little computation required to perform classification on model
@@ -56,11 +62,11 @@ The **benefits** of using a decision tree are:
 - Identify important features
 
 The **weaknesses** of using a decision tree are: 
-- Sensitivity to overfitting and underfitting data
+- Sensistivity to overfitting and underfitting data
 - Bins may introduce bias
 - May lack human reasoning or intuitive splitting
 - Can be expensive for large datasets or for many features 
-    - `cost = O(n^n)
+    - `cost = O(n^n)`
 
 
 #### Tabular results for decision tree classifier:
