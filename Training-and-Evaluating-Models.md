@@ -4,7 +4,7 @@ Now we begin to select models to evaluate our data. I have chosen three classifi
 
 
 ## *Model A: Support Vector Machines*
-Support vector machines](http://scikit-learn.org/stable/modules/svm.html "Support Vector Machines") are a supervised learning technique that is often used for classiciation. Support vectors are often used to calculate an optimal hyperplane by classifying training data into categorical functions. The algorithm then learns to assign new examples to a corresponding category of relating features. 
+[Support vector machines](http://scikit-learn.org/stable/modules/svm.html "Support Vector Machines") are a supervised learning technique that is often used for classiciation. Support vectors are often used to calculate an optimal hyperplane by classifying training data into categorical functions. The algorithm then learns to assign new examples to a corresponding category of relating features. 
 
 The **strengths** of using SVMs are:
 - Highly effective with large datasets
