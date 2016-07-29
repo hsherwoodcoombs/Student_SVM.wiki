@@ -4,7 +4,13 @@ Building a Student Intervention System
 
 ## About
 
-This project is for the [Udacity Machine Learning Nanodegree by Google](https://www.udacity.com/course/machine-learning-engineer-nanodegree-by-google--nd009). The goal of this project is to identify students who may fail and apply early intervention to prevent such failures. 
+This project is for the [Udacity Machine Learning Nanodegree by Google](https://www.udacity.com/course/machine-learning-engineer-nanodegree-by-google--nd009).
+
+## Supervised Learning
+
+**Supervised learning** is a method a computational method used to predict target values. This method works by developing a link between two sets: **observed data** (x) and **external data** (y), that which we want to predict. 
+
+The goal of this project is to identify students who may need early intervention before they fail to graduate; that is to classify the students into labels. Therefore we will be looking at learning from our observed student data to be able to predict a students chance of passing, this will be the external data). 
 
 ## Install
 
