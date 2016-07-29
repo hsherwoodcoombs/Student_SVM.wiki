@@ -12,17 +12,24 @@ Based on the available data, limited resources, cost, and performance I would se
 
 # Model in Layman's Terms
 
-A support vector machine is a learning algorithm that receives data as input and outputs a function which can be used to predict future data. SVMs maximize the margin around a line (or in more than two dimensions, hyperplanes) when there are many possible solutions, therefore, defining the best way to *linearly separate the data*.
+### What is a SVM?
+A support vector machine is a learning algorithm that receives data as input and outputs a function which can be used to predict future data. SVMs maximize the margin around a line (or in more than two dimensions, hyperplanes) when there are many possible solutions, therefore defining the best way to *linearly separate the data*.
 
+When we want to make a new prediction on a student, the SVM will output what group the student belongs too: the passing students or failing students. This prediction is determined by a calculated divide among the two groups (pass/fail). 
 
 In a linear function, the separator is expressed as `ax + by = c` such that:
 
    a<span style="color:red">x</span> + b<span style="color:red">y</span> ≥ c, for <span style="color:red">red</span> points
    
-   a<span style="color:blue">x</span> + b<span style="color:blue">y</span> ≤ c, for <span style="color:blue">blue</span> points
+   a<span style="color:blue">x</span> + b<span style="color:blue">y</span> ≤ c, for <span style="color:blue">green</span> points
    
 In the case of students passing, we are given data for a set of students. The data includes age, health, school, number of failures, etc. These attributes become features to collectively distinguish and predict against the target variable which is if the student passed or not. The goal is to classify these two groups of students- those who passed and those who did not- so we can distinguish them from another and create a prediction mechanism.
 
-Below is a modeled SVM, displaying three support vectors. 
+Below is a modeled SVM, displaying three support vectors (credit OpenCV). 
 
-![SVM kernels](http://docs.opencv.org/2.4/_images/optimal-hyperplane.png)
+![Support Vector Model](http://docs.opencv.org/2.4/_images/optimal-hyperplane.png)
+
+### The Kernel Trick
+SVMs are great but in the real world, not all data is optimally separated linearly. This is how the kernel trick comes in! The **Kernel Trick** essentially allows you to build a more optimal division so you are not bound to only linear models. The model works by mapping data on different dimensions (think graphically by x-y-z) so the points are separable. 
+
+![Kernel Trick](https://www.dtreg.com/uploaded/pageimg/SvmDimensionMap.jpg)
